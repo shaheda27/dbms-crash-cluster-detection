@@ -1,4 +1,4 @@
-<?php
+<?php// Developed by Nooria Mohammadi
 require 'config.php';
 head('Results');
 $months = $pdo->query("SELECT DATE_FORMAT(accident_date,'%Y-%m') FROM accident GROUP BY 1 ORDER BY 1 DESC")->fetchAll(PDO::FETCH_COLUMN);
