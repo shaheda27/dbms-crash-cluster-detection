@@ -1,4 +1,4 @@
-<?php
+<?php  //Developed by Wasifah Wajihah
 // Dummy RUN RESULTS for Chapter 6: simulates ~6 years of future operation (2027-2032), 90 runs = 30 per member.
 // Real crash data is NOT touched. Simulated rows are marked detection_run.is_simulated = 1.
 require 'config.php';
