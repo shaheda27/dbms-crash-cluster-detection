@@ -1,4 +1,4 @@
-<?php
+<?php  //developed by Wasifah Wajihah
 // Replays the 90 planned detection runs (30 per member, in the planned order) on the CLEANED location names.
 // WARNING: deletes every real detection run (is_simulated = 0) first. Simulated runs are not touched.
 require 'config.php';
